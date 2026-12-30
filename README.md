@@ -22,7 +22,16 @@ erDiagram
 |---|---|---|---|
 | 2,000 | 2,000,270 | 484,994 | 24.2% |
 
+## Key insights
+- **Tunis** is the top region with 35% of sales.
+- **Informatique** is the leading category with 53% of sales.
+- **Laptop** generates the most profit (129,660 TND).
+- Sales changed by +14.1% from 2025 to 2026.
+
+These results come from synthetic data and do not describe a real market.
+
 ## Charts
+![Monthly sales](charts/monthly_sales.svg)
 ![Sales by region](charts/sales_by_region.svg)
 ![Profit by product](charts/profit_by_product.svg)
 ![Sales by category](charts/sales_by_category.svg)
