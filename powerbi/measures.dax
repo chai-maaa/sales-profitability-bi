@@ -1,0 +1,7 @@
+Total Sales = SUM(fact_sales[sales])
+Total Profit = SUM(fact_sales[profit])
+Profit Margin % = DIVIDE([Total Profit], [Total Sales])
+Orders = COUNTROWS(fact_sales)
+Average Order Value = DIVIDE([Total Sales], [Orders])
+Sales PY = CALCULATE([Total Sales], SAMEPERIODLASTYEAR(dim_date[date]))
+Sales Growth % = DIVIDE([Total Sales] - [Sales PY], [Sales PY])

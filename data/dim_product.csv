@@ -1,0 +1,9 @@
+product_id,product,category,unit_price,unit_cost
+1,Laptop,Informatique,1800,1450
+2,Ecran 24,Informatique,450,330
+3,Clavier,Accessoires,60,32
+4,Souris,Accessoires,35,18
+5,Imprimante,Bureautique,520,400
+6,Chaise,Mobilier,280,180
+7,Bureau,Mobilier,490,340
+8,Casque,Accessoires,120,70
